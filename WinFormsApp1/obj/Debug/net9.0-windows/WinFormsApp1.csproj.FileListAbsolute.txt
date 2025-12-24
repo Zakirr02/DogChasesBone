@@ -1,0 +1,17 @@
+E:\New folder\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.exe
+E:\New folder\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.deps.json
+E:\New folder\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.runtimeconfig.json
+E:\New folder\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.dll
+E:\New folder\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.pdb
+E:\New folder\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.Form1.resources
+E:\New folder\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.Properties.Resources.resources
+E:\New folder\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+E:\New folder\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+E:\New folder\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+E:\New folder\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfo.cs
+E:\New folder\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+E:\New folder\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.dll
+E:\New folder\WinFormsApp1\obj\Debug\net9.0-windows\refint\WinFormsApp1.dll
+E:\New folder\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.pdb
+E:\New folder\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.genruntimeconfig.cache
+E:\New folder\WinFormsApp1\obj\Debug\net9.0-windows\ref\WinFormsApp1.dll
